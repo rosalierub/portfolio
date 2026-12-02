@@ -193,3 +193,6 @@ blockquote cite { display: block; font-family: var(--sans); font-size: 0.9rem; c
   .facts { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
 }
+
+/* Footer credit line */
+.footer-note { flex-basis: 100%; margin: 4px 0 0; font-size: 0.8rem; color: var(--muted); }
