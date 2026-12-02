@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-  <rect width="800" height="500" fill="#f6e6df"/>
-  <g fill="none" stroke="#c2512f" stroke-width="3" opacity="0.55">
+  <rect width="800" height="500" fill="#e9ebfc"/>
+  <g fill="none" stroke="#2b3bd6" stroke-width="3" opacity="0.55">
     <rect x="330" y="190" width="140" height="110" rx="10"/>
     <circle cx="370" cy="230" r="14"/>
     <path d="M335 290 l45 -40 l30 25 l25 -20 l35 35"/>
   </g>
-  <text x="400" y="345" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#c2512f" opacity="0.8">Your image here</text>
+  <text x="400" y="345" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#2b3bd6" opacity="0.8">Your image here</text>
 </svg>

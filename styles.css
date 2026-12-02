@@ -3,13 +3,13 @@
    Change the colors and fonts here to restyle the whole site.
    =========================================== */
 :root {
-  --bg: #faf8f5;
+  --bg: #f6f6f4;
   --surface: #ffffff;
   --ink: #1c1b1a;
   --muted: #6b6762;
   --line: #e7e2db;
-  --accent: #c2512f;       /* main brand color */
-  --accent-soft: #f6e6df;
+  --accent: #2b3bd6;       /* main brand color */
+  --accent-soft: #e9ebfc;
   --placeholder: #fff4d6;  /* yellow highlight for text still to replace */
   --radius: 14px;
   --max: 1120px;
@@ -44,7 +44,7 @@ a { color: inherit; }
 /* ---------- Header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(250, 248, 245, 0.9);
+  background: rgba(246, 246, 244, 0.9);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
